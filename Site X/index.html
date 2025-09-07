@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enciclopédia Aeroespacial Mundial</title>
+    <meta name="description" content="Enciclopédia Aeroespacial Mundial: Explore lançamentos espaciais futuros, missões em andamento e as últimas notícias do setor aeroespacial.">
+    <meta name="keywords" content="Enciclopédia, Aeroespacial, Exploração Espacial, Tecnologia Espacial, Lançamentos, Missões Espaciais">
+</head>
+
+<body>
+    <div class="main-container">
+        <header>
+            <h1>Enciclopédia Aeroespacial Mundial</h1>
+        </header>
+        <button onclick="toggleMode()">Alternar Modo</button>
+        <div class="tab-container">
+            <button class="tab-button" onclick="openPage('paises.html')">Países com Programas Espaciais</button>
+        </div>   
+        <main>
+            <section class="intro">
+                <h2>Bem-vindo à Enciclopédia Aeroespacial Mundial</h2>
+                <p>Acompanhe os próximos lançamentos espaciais, missões em andamento e as últimas novidades do setor.</p>
+            </section>
+
+            <input type="text" id="searchInput" onkeyup="searchSite()" placeholder="Pesquisar...">
+
+            <!-- Nova seção: Lançamentos Futuros -->
+            <section class="launches">
+                <h2>Lançamentos Futuros 🚀</h2>
+                <div class="launch-item">
+                    <h3><a href="lancamento1.html">Artemis II - NASA</a></h3>
+                    <p>Próxima missão tripulada ao redor da Lua, prevista para 2025.</p>
+                </div>
+                <div class="launch-item">
+                    <h3><a href="lancamento2.html">Starship - SpaceX</a></h3>
+                    <p>Teste orbital do foguete Starship, planejado para os próximos meses.</p>
+                </div>
+            </section>
+
+            <!-- Nova seção: Missões em Andamento -->
+            <section class="missions">
+                <h2>Missões em Andamento 🛰️</h2>
+                <div class="mission-item">
+                    <h3><a href="perseverance.html">Rover Perseverance - Marte</a></h3>
+                    <p>O rover continua sua busca por sinais de vida em Marte.</p>
+                </div>
+                <div class="mission-item">
+                    <h3><a href="jameswebb.html">Telescópio Espacial James Webb</a></h3>
+                    <p>Capturando imagens incríveis do universo profundo.</p>
+                </div>
+            </section>
+
+            <!-- Nova seção: Últimas Notícias -->
+            <section class="latest-news">
+                <h2>Últimas Notícias 📰</h2>
+                <div class="news-item">
+                    <h3><a href="satellite.html">Novo Satélite Meteorológico</a></h3>
+                    <p>Um novo satélite foi lançado para monitorar o clima em tempo real.</p>
+                </div>
+                <div class="news-item">
+                    <h3><a href="mars.html">Descoberta em Marte</a></h3>
+                    <p>Pesquisadores encontram possíveis sinais de água subterrânea no planeta vermelho.</p>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2024 Enciclopédia Aeroespacial Mundial. Todos os direitos reservados.</p>
+        </footer>
+    </div>
+
+    <script src="scripts.js"></script>
+</body>
+</html>

@@ -1,0 +1,286 @@
+/* 🌑🌞 Configuração de Tema Claro e Escuro */
+:root {
+    --background-dark: #121212;
+    --background-light: #f4f4f4;
+    --text-dark: #e0e0e0;
+    --text-light: #333;
+    --container-dark: #1e1e1e;
+    --container-light: #ffffff;
+    --border-dark: #333;
+    --border-light: #ddd;
+    --button-dark: linear-gradient(45deg, #007BFF, #00FF99);
+    --button-light: linear-gradient(45deg, #0044cc, #00cc88);
+    --highlight-dark: #00ffcc;
+    --highlight-light: #0077cc;
+}
+
+/* Transição suave ao alternar modos */
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 20px;
+    background-color: var(--background-dark);
+    color: var(--text-dark);
+    transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+/* Contêiner principal */
+.main-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: var(--container-dark);
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    transition: background-color 0.4s ease;
+}
+
+/* Botões */
+button, .tab-button {
+    font-size: 14pt;
+    padding: 10px 20px;
+    margin: 5px;
+    border: none;
+    border-radius: 5px;
+    background: var(--button-dark);
+    color: #fff;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+button:hover, .tab-button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 10px rgba(0, 255, 153, 0.4);
+}
+
+/* Melhorias no botão de alternância de tema */
+button:focus {
+    outline: none;
+}
+
+/* Cabeçalhos */
+h1, h2, h3 {
+    color: var(--highlight-dark);
+    margin: 20px 0;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+/* Parágrafos */
+p {
+    color: #b0b0b0;
+    line-height: 1.6;
+}
+
+/* Links */
+a {
+    color: var(--highlight-dark);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: #00ffaa;
+    text-decoration: underline;
+}
+
+/* Rodapé */
+footer {
+    text-align: center;
+    margin-top: 20px;
+    color: #777;
+    font-size: 12px;
+}
+
+/* Seções */
+.launches, .missions, .latest-news {
+    margin-top: 40px;
+}
+
+.launch-item, .mission-item, .news-item {
+    margin-bottom: 20px;
+    padding: 15px;
+    background-color: var(--container-dark);
+    border: 1px solid var(--border-dark);
+    border-radius: 5px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.launch-item:hover, .mission-item:hover, .news-item:hover {
+    transform: scale(1.02);
+    background-color: #333;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .main-container {
+        padding: 10px;
+    }
+
+    .highlights {
+        flex-direction: column;
+    }
+
+    .highlight-item {
+        margin: 10px 0;
+    }
+
+    button, .tab-button {
+        font-size: 12pt;
+        padding: 8px 15px;
+    }
+}
+
+/* 🌞 Modo Claro */
+.light-mode {
+    background-color: var(--background-light);
+    color: var(--text-light);
+}
+
+.light-mode .main-container {
+    background-color: var(--container-light);
+}
+
+.light-mode .launch-item, 
+.light-mode .mission-item, 
+.light-mode .news-item {
+    background-color: var(--container-light);
+    border: 1px solid var(--border-light);
+}
+
+.light-mode h1, 
+.light-mode h2, 
+.light-mode h3 {
+    color: var(--highlight-light);
+}
+
+.light-mode a {
+    color: var(--highlight-light);
+}
+
+.light-mode a:hover {
+    color: #0056b3;
+}
+
+.light-mode button, 
+.light-mode .tab-button {
+    background: var(--button-light);
+}
+/* Estilo para a lista de países */
+.countries {
+    margin-top: 40px;
+}
+
+.country-list {
+    list-style-type: none;
+    padding: 0;
+}
+
+.country-list li {
+    padding: 10px;
+    background-color: #292929;
+    border: 1px solid #333;
+    border-radius: 5px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    margin-bottom: 10px;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.country-list li:hover {
+    transform: scale(1.02);
+    background-color: #333;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+}
+
+/* Melhorando a aparência dos links */
+.country-list a {
+    color: #00ffcc;
+    font-weight: bold;
+}
+
+.country-list a:hover {
+    color: #00ffaa;
+    text-decoration: underline;
+}
+/* 🔹 Configuração do plano de fundo fixo */
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: url('espaco.jpg') no-repeat center center fixed;
+    background-size: cover;
+    color: #e0e0e0;
+    transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+/* 🔹 Modo Escuro: Fundo sólido */
+.main-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    background: rgba(30, 30, 30, 0.85); /* Fundo semi-transparente escuro */
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.4s ease, backdrop-filter 0.4s ease;
+}
+
+/* 🔹 Estilização da Introdução */
+.intro {
+    text-align: center;
+    padding: 50px 20px;
+    background: rgba(0, 0, 0, 0.6); /* Fundo semi-transparente escuro */
+    border-radius: 10px;
+}
+
+.intro h2 {
+    color: #00ffcc;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.4);
+}
+
+.intro p {
+    font-size: 18px;
+    color: #b0b0b0;
+}
+
+/* 🔹 Removemos a exibição da imagem dentro da introdução */
+.intro img {
+    display: none;
+}
+
+/* 🔹 Modo Claro - Mantendo Transparência */
+.light-mode .main-container {
+    background: rgba(255, 255, 255, 0.6); /* Fundo branco transparente */
+    backdrop-filter: blur(10px); /* Efeito de desfoque para um visual futurista */
+    color: #222; /* Texto mais escuro para contraste */
+}
+
+.light-mode .intro {
+    background: rgba(255, 255, 255, 0.4); /* Fundo mais translúcido */
+}
+
+/* 🔹 Modo Claro - Ajustando Cores */
+.light-mode h1, 
+.light-mode h2, 
+.light-mode h3 {
+    color: #0077cc;
+}
+
+.light-mode a {
+    color: #0077cc;
+}
+
+.light-mode a:hover {
+    color: #0056b3;
+}
+
+/* 🔹 Ajuste para responsividade */
+@media (max-width: 768px) {
+    .main-container {
+        padding: 10px;
+    }
+
+    .intro {
+        padding: 30px 15px;
+    }
+}
+
